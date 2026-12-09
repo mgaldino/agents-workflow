@@ -1,0 +1,4 @@
+interface:
+  display_name: "DiD Identification Audit"
+  short_description: "Audit causal identification in panel designs"
+  default_prompt: "Use $causal-did-identification to assess the identification assumptions in this DiD or synthetic-control design."

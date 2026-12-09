@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rastrear regra"
+  short_description: "Encontre a instrução por trás de uma correção repetida"
+  default_prompt: "Use $rastrear-regra para descobrir por que esse comportamento voltou e propor a menor edição na instrução de origem."

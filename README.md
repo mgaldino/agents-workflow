@@ -1,53 +1,33 @@
-# Agents Workflow
+# Workflow de IA para pesquisa
 
-Repositório para organizar skills e fluxos de trabalho com Codex/Claude para projetos de análise, monitoramento e entrega.
+Uso Codex e Claude Code na pesquisa em ciência política e economia política internacional. Organizo tarefas recorrentes em *skills*. Cada uma reúne instruções para um procedimento, com referências e scripts quando necessários. Este repositório traz uma seleção que pode ser usada nos dois ambientes. [Visão geral no meu site](https://mgaldino.github.io/ai-workflow/).
 
-## Pasta oficial para uso no Codex
+## Como trabalho
 
-Para instalação e uso no dia a dia, considere **apenas**:
+- **Escopo e retomada.** Defino o resultado esperado e a versão dos arquivos. Em tarefas longas, registro no projeto as decisões, as verificações e o próximo passo.
+- **Revisão de manuscritos.** Em textos complexos, registro o argumento, suas hipóteses e suas evidências com remissões ao manuscrito. Quando a revisão pede leitores independentes, confiro os achados no texto e nos resultados antes de decidir quais correções aplicar.
+- **Análise reproduzível.** Uso principalmente R para análise de dados e mantenho os cálculos em scripts separados do manuscrito. Documento a procedência dos dados e confiro as tabelas e figuras contra os resultados que as geraram.
+- **Modelos formais.** Verifico as condições de equilíbrio e as provas. Quando formalizo um resultado em Lean, confiro a correspondência entre o enunciado do artigo e o enunciado formal e verifico a compilação da prova.
 
-- `codex-agents/`
+## Skills de pesquisa
 
-Todo o restante do repositório (`skills-docs/`, `rules-docs/`, etc.) não deve ser usado para instalação operacional das skills da equipe.
+| Quando usar | Skill |
+| --- | --- |
+| Preparar uma revisão de manuscrito complexo com uma leitura verificável do argumento | [`argument-fidelity-gate`](skills/argument-fidelity-gate/SKILL.md) |
+| Conferir cada apontamento de um parecer contra o texto, o código ou os resultados citados | [`adjudicate-review`](skills/adjudicate-review/SKILL.md) |
+| Revisar a estratégia causal de um estudo com diferenças em diferenças (DiD) | [`causal-did-review`](skills/causal-did-review/SKILL.md) |
+| Examinar hipóteses de identificação, a escolha do estimador ou a inferência de um estudo | [`causal-did-identification`](skills/causal-did-identification/SKILL.md), [`causal-did-estimation`](skills/causal-did-estimation/SKILL.md) e [`causal-did-inference`](skills/causal-did-inference/SKILL.md) |
+| Revisar um estudo que usa diferenças em diferenças sintéticas (SDiD) | [`sdid-review`](skills/sdid-review/SKILL.md) |
+| Conferir resultados de equilíbrio e provas em teoria dos jogos | [`game-theory-audit`](skills/game-theory-audit/SKILL.md) |
+| Escolher como apresentar resultados formais, com atenção a enunciados, exemplos, figuras e provas | [`formal-model-presentation`](skills/formal-model-presentation/SKILL.md) |
+| Rastrear uma orientação que pode explicar a repetição de um comportamento já corrigido | [`rastrear-regra`](skills/rastrear-regra/SKILL.md) |
 
-## Começar rápido (sem conhecimento técnico)
+## Usar no seu projeto
 
-1. Abra o Codex no seu computador.
-2. Copie e cole o prompt abaixo.
-3. Aguarde a instalação e leia o resumo final que o Codex mostrar.
+1. Baixe ou clone este repositório e escolha as skills no catálogo. Copie a pasta inteira de cada skill selecionada a partir de [`skills/`](skills/), incluindo seus arquivos de apoio.
+2. Na raiz do **seu projeto**, coloque as pastas em `.agents/skills/` para o Codex ou em `.claude/skills/` para o Claude Code. [Documentação do Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) e [documentação do Claude Code](https://code.claude.com/docs/en/skills#choose-where-skills-load).
+3. Ao abrir o projeto no assistente, indique o nome da skill, o arquivo a analisar e o resultado que espera. Por exemplo, no Codex, `Use $game-theory-audit para verificar a Proposição 2 de paper.tex e localizar cada passo da prova.` No Claude Code, use `/game-theory-audit` com o mesmo pedido.
 
-```text
-Quero instalar as skills da Alandar neste computador.
+Para a revisão completa de DiD, copie `causal-did-review` e os três módulos de identificação, estimação e inferência. Para adjudicar achados que dependem de um contrato do argumento, copie também `argument-fidelity-gate`. Os scripts de validação desses dois pacotes usam Python 3.
 
-Faça tudo automaticamente:
-1) Verifique se existe a pasta ~/.codex/skills.
-2) Faça backup das skills locais em ~/.codex/skills_backup_<datahora>.
-3) Tente clonar o repositório https://github.com/mgaldino/agents-workflow.git para /tmp/alandar-skills.
-4) Se git não estiver disponível, baixe o ZIP da branch main via HTTPS, extraia em /tmp/alandar-skills.
-5) Use somente /tmp/alandar-skills/codex-agents como origem.
-6) Copie para ~/.codex/skills/ apenas o conteúdo de /tmp/alandar-skills/codex-agents/skills/.
-7) Se /tmp/alandar-skills/codex-agents/skills não existir, pare e me avise.
-8) Liste as skills instaladas no final.
-9) Me diga exatamente o que foi feito e qualquer erro.
-
-Não use skills-docs, rules-docs ou outras pastas do repositório para instalação.
-
-Não altere nada fora de ~/.codex/skills e /tmp.
-```
-
-## Guias
-
-- Uso no dia a dia: [GUIA_RAPIDO.md](GUIA_RAPIDO.md)
-- Criar e editar skills: [GUIA_CRIAR_SKILL.md](GUIA_CRIAR_SKILL.md)
-- Biblioteca de prompts: [EXEMPLOS_PROMPTS.md](EXEMPLOS_PROMPTS.md)
-
-## Estrutura recomendada para skills da equipe
-
-- Caminho base: `codex-agents/skills/`
-- `al-triagem`: intake e roteamento
-- `al-convidados`: lista priorizada de convidados
-- `al-legis`: monitoramento legislativo
-- `al-falas`: monitoramento de falas
-- `al-critica`: avaliação independente
-- `al-fontes`: verificação de fontes
-- `al-entrega`: empacotamento final de entregáveis
+As pastas [`skills-docs/`](skills-docs/) e [`rules-docs/`](rules-docs/) reúnem materiais da versão inicial do workflow.

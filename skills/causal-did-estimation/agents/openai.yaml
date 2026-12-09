@@ -1,0 +1,4 @@
+interface:
+  display_name: "DiD Estimation Audit"
+  short_description: "Review estimation choices for causal panels"
+  default_prompt: "Use $causal-did-estimation to review whether this DiD, SDiD, SCM, or factor-model estimation strategy is correctly specified."

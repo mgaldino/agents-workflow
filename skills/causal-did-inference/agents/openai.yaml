@@ -1,0 +1,4 @@
+interface:
+  display_name: "DiD Inference Audit"
+  short_description: "Assess uncertainty for causal panel designs"
+  default_prompt: "Use $causal-did-inference to evaluate standard errors, clustering, bootstrap, placebo, equivalence, or Bayesian inference for this causal panel design."

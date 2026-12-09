@@ -1,0 +1,7 @@
+interface:
+  display_name: "SDiD Review"
+  short_description: "Critique synthetic DID designs"
+  default_prompt: "Use $sdid-review to review this paper's synthetic difference-in-differences design, diagnostics, and inference."
+
+policy:
+  allow_implicit_invocation: true

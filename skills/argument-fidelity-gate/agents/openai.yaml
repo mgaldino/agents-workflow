@@ -1,0 +1,3 @@
+interface:
+  display_name: "Argument Fidelity Gate"
+  short_description: "Bind a faithful argument contract to an exact manuscript"

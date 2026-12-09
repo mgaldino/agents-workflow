@@ -1,0 +1,4 @@
+interface:
+  display_name: "Causal DiD Review"
+  short_description: "Full causal review for DiD-like designs"
+  default_prompt: "Use $causal-did-review to produce a full identification, estimation, and inference review for this DiD-like causal design."

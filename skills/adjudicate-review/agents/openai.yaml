@@ -1,0 +1,3 @@
+interface:
+  display_name: "Adjudicate Review"
+  short_description: "Verify review findings against source evidence"
