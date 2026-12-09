@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Programa do curso</title>
+  <link rel="icon" href="icone.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="curso.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-label="skip">Ir para o conteúdo</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#mapa">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="brand-name"></span>
+      </a>
+      <nav class="site-nav" aria-label="Seções do curso" data-aria="sections">
+        <a href="#mapa" data-view="mapa" data-label="map">Percurso</a>
+        <a href="#pratica" data-view="pratica" data-label="practice" hidden>Prática</a>
+        <a href="#programa" data-view="programa" data-label="program">Programa</a>
+        <a href="#leituras" data-view="leituras" data-label="readings" hidden>Leituras</a>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button" aria-label="Ativar tema escuro">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section id="hero" class="hero shell" aria-labelledby="course-title">
+      <p id="course-context" class="course-context" hidden></p>
+      <h1 id="course-title"></h1>
+      <p id="course-summary" class="hero-summary" hidden></p>
+      <div class="hero-actions">
+        <a id="start-course" class="action-primary" href="#mapa" data-label="start">Começar o curso</a>
+        <a href="#lanes" class="text-link" data-label="explore">Ver o mapa</a>
+      </div>
+    </section>
+
+    <section class="workspace shell" id="view-mapa" aria-labelledby="heading-mapa">
+      <div class="section-heading map-heading">
+        <div>
+          <h2 id="heading-mapa" tabindex="-1" data-label="mapTitle">Mapa das aulas</h2>
+          <p id="map-calendar" class="map-calendar" hidden></p>
+        </div>
+        <details id="map-search" class="map-search">
+          <summary data-label="searchButton">Buscar</summary>
+          <div class="search-wrap">
+            <form id="search-form" role="search" autocomplete="off">
+              <label class="sr-only" for="search" data-label="search">Buscar aulas e tópicos</label>
+              <input id="search" type="search" aria-controls="search-results">
+            </form>
+            <div id="search-results" class="search-results" hidden></div>
+            <span id="search-status" class="sr-only" role="status"></span>
+          </div>
+        </details>
+      </div>
+
+      <p id="map-description" class="map-description" aria-live="polite"></p>
+      <div class="canvas-wrap">
+        <canvas id="connections" aria-hidden="true"></canvas>
+        <div id="lanes" class="lanes"></div>
+      </div>
+      <noscript><p>Ative o JavaScript para explorar as aulas.</p></noscript>
+    </section>
+
+    <article id="detail" class="shell inspector" aria-labelledby="lesson-title" hidden></article>
+
+    <section class="workspace shell" id="view-programa" aria-labelledby="heading-programa" hidden>
+      <h2 id="heading-programa" class="view-title" tabindex="-1" data-label="program">Programa</h2>
+      <div class="program-layout">
+        <div id="program-content"></div>
+        <section id="agenda" class="agenda" aria-labelledby="agenda-title">
+          <h3 id="agenda-title" data-label="schedule">Cronograma</h3>
+          <ol id="agenda-list"></ol>
+        </section>
+      </div>
+    </section>
+
+    <section class="workspace shell" id="view-pratica" aria-labelledby="heading-pratica" hidden>
+      <h2 id="heading-pratica" class="view-title" tabindex="-1" data-label="practice">Prática</h2>
+      <div id="practice-list"></div>
+    </section>
+
+    <section class="workspace shell" id="view-leituras" aria-labelledby="heading-leituras" hidden>
+      <h2 id="heading-leituras" class="view-title" tabindex="-1" data-label="readings">Leituras</h2>
+      <div id="reading-list"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <p id="footer-meta"></p>
+      <nav class="footer-links" aria-label="Links do rodapé" data-aria="footerLinks">
+        <a id="teaching-link" class="text-link" hidden><span aria-hidden="true">←</span> <span data-label="teaching">Ensino</span></a>
+        <a id="source-link" class="text-link" hidden><span data-label="source">Programa original</span> <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

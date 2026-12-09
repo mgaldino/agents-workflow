@@ -1,0 +1,4 @@
+interface:
+  display_name: "Site de programa de curso"
+  short_description: "Crie um site navegável a partir de um programa"
+  default_prompt: "Use $site-programa-curso para criar uma versão local navegável deste programa."

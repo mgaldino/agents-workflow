@@ -1,6 +1,6 @@
-# Workflow de IA para pesquisa
+# Workflow de IA para pesquisa e ensino
 
-Uso Codex e Claude Code na pesquisa em ciência política e economia política internacional. Organizo tarefas recorrentes em *skills*. Cada uma reúne instruções para um procedimento, com referências e scripts quando necessários. Este repositório traz uma seleção que pode ser usada nos dois ambientes. [Visão geral no meu site](https://mgaldino.github.io/ai-workflow/).
+Uso Codex e Claude Code na pesquisa em ciência política e economia política internacional e na preparação de materiais de ensino. Organizo tarefas recorrentes em *skills*. Cada uma reúne instruções para um procedimento, com referências e scripts quando necessários. Este repositório traz uma seleção que pode ser usada nos dois ambientes. [Visão geral no meu site](https://mgaldino.github.io/ai-workflow/).
 
 ## Como trabalho
 
@@ -21,6 +21,10 @@ Uso Codex e Claude Code na pesquisa em ciência política e economia política i
 | Conferir resultados de equilíbrio e provas em teoria dos jogos | [`game-theory-audit`](skills/game-theory-audit/SKILL.md) |
 | Escolher como apresentar resultados formais, com atenção a enunciados, exemplos, figuras e provas | [`formal-model-presentation`](skills/formal-model-presentation/SKILL.md) |
 | Rastrear uma orientação que pode explicar a repetição de um comportamento já corrigido | [`rastrear-regra`](skills/rastrear-regra/SKILL.md) |
+
+## Skills de ensino
+
+Crie ou atualize um site navegável a partir do programa vigente de uma disciplina. A skill inclui um gerador em Python 3 e um modelo com mapa de aulas e tópicos, dependências entre conceitos e atividades práticas. [`site-programa-curso`](skills/site-programa-curso/SKILL.md).
 
 ## Usar no seu projeto
 
