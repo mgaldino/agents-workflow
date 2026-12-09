@@ -1,8 +1,6 @@
 ---
 name: formal-model-writing
 description: "Avaliar apresentacao tecnica de modelos formais em CP/RI (notacao, definicoes, resultados, provas, figuras, assumptions, exemplos) — baseado em Thomson 1999 e Board & Meyer-ter-Vehn 2018"
-argument-hint: "[arquivo do manuscrito .Rmd, .tex, .md, ou .pdf contendo modelo formal]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Avaliacao de Apresentacao Tecnica do Modelo Formal
@@ -42,14 +40,14 @@ Avaliar:
 
 ### D3. Notacao (Thomson, Secao 3)
 
-**Principio central**: "The best notation is notation that can be guessed" (Thomson).
+**Princípio de Thomson**. Escolha símbolos cujo significado o leitor consiga inferir pelo contexto.
 
 Avaliar cada item:
 
 - [ ] **Notacao reconhecivel** — As variaveis usam letras que sugerem seu conteudo? (p para probabilidade, u para utilidade, R para relacao de preferencia, v para votos, etc.)
 - [ ] **Abreviacoes mnemonicas** — Assumptions e propriedades usam nomes descritivos (Diff, Mon, Conv) em vez de A1, A2, A3?
 - [ ] **Parcimonia de simbolos** — Ha notacao introduzida mas usada apenas uma ou duas vezes? Se sim, e desnecessaria.
-- [ ] **Sem ambiguidade funcional** — Se b_i e a demanda do agente i, e d_i tambem e funcao de R_i, a dependencia funcional pode criar ambiguidades? (Thomson: "dropping this functional dependence may not create ambiguities")
+- [ ] **Sem ambiguidade funcional** — Se b_i designa a demanda do agente i e d_i depende de R_i, omitir a dependência gera ambiguidade? (Thomson)
 - [ ] **Subscripts vs. superscripts** — O texto usa combinacoes legiveis? Com apenas dois agentes, x e y sao melhores que x_1 e x_2 (Thomson).
 - [ ] **Limites de somatorio** — Quando o contexto e claro, Σx_i e preferivel a Σ_{i=1}^n x_i (Thomson).
 - [ ] **Notacao de utilidade** — Se apenas preferencias importam, usar R_i (relacao) em vez de u_i (funcao numerica) evita confusao com cardinalidade.
@@ -59,15 +57,15 @@ Avaliar cada item:
 
 ### D4. Definicoes (Thomson, Secao 4)
 
-**Principio central**: "Be unambiguous when you define a new term. Make it immediately clear that indeed it is new." (Thomson)
+**Princípio de Thomson**. Sinalize a introdução de um termo e defina seu significado sem ambiguidade.
 
 Avaliar:
 - [ ] **Destaque tipografico** — Termos definidos estao em negrito ou italico? O leitor consegue localizar definicoes folheando?
 - [ ] **Exemplos ilustrativos** — Para definicoes importantes, ha exemplos nas 4 categorias de Thomson? (1) objetos que satisfazem; (2) objetos que nao satisfazem; (3) quase satisfazem mas nao; (4) quase nao satisfazem mas sim
 - [ ] **Sequencia logica** — Cada definicao usa apenas termos ja definidos? Ou o leitor precisa esperar para entender?
-- [ ] **Separacao formal/interpretacao** — Definicoes formais estao separadas de suas interpretacoes? (Thomson: "separate formal definitions from their interpretations")
+- [ ] **Definição e interpretação** — Apresente primeiro a definição formal e depois explique seu sentido no contexto do modelo (Thomson).
 - [ ] **Tipo do objeto** — Ao introduzir notacao, o paper diz que TIPO de objeto matematico designa? (ponto, funcao, conjunto, correspondencia)
-- [ ] **Conceitos na generalidade plena** — Conceitos basicos sao apresentados em sua generalidade total antes de aplicar ao framework especifico? (Thomson: "present the basic concepts of your theory in their full generality")
+- [ ] **Generalidade** — A definição do conceito básico vale antes da aplicação ao caso particular? (Thomson)
 - [ ] **Um nome por conceito** — Cada conceito tem um e apenas um nome? Sem alternar entre sinonimos?
 
 ### D5. Enunciado dos resultados (The Analysis — Board & Meyer-ter-Vehn)
@@ -78,13 +76,13 @@ Para CADA proposicao/teorema, avaliar a sequencia de Board & Meyer-ter-Vehn:
 1. **Antes do resultado** — Ha contexto suficiente? Definicoes relevantes estao logo acima? O leitor sabe o que o resultado vai dizer em palavras?
 2. **O enunciado** — E auto-contido? Evita equacoes longas? Definicoes embutidas no enunciado?
 3. **A prova** — Se interessante/curta: esta no texto. Se padrao/tediosa: esta no apendice. Se e a derivacao principal: ha versao heuristica no texto antes da prova formal?
-4. **A intuicao** — Apos o resultado, ha explicacao em linguagem natural? (Board & Meyer-ter-Vehn: "Every result should be explained in simple English unless it is obvious or technical")
+4. **A intuição** — Quando o resultado exigir interpretação, o texto explica em linguagem simples o que implica e por que vale? (Board & Meyer-ter-Vehn)
 5. **Implicacoes** — Se o resultado e usado depois ou tem implicacoes empiricas/de politica publica, isso e dito?
 
 Avaliar tambem:
-- [ ] **Formato paralelo** — Resultados similares usam o mesmo formato? (Thomson: "use a common format for the formal statements of your results, and for parts of proofs that are similar")
-- [ ] **Formula "Define p. Define q. Theorem: Every p is q"** — Os resultados seguem este padrao de Board & Meyer-ter-Vehn?
-- [ ] **Resultados sao takeaway messages** — Os teoremas sao frases compreensiveis em linguagem natural que tambem sao matematicamente verdadeiras? Ex: "Every competitive equilibrium is Pareto efficient" (Board & Meyer-ter-Vehn)
+- [ ] **Formato paralelo** — Os enunciados e passos de prova análogos seguem a mesma estrutura? (Thomson)
+- [ ] **Relação entre condições e conclusão** — Os termos são definidos antes de o resultado enunciar a relação entre eles? (Board & Meyer-ter-Vehn)
+- [ ] **Resultado compreensível** — O leitor consegue dizer em palavras o que o teorema demonstra? Um exemplo é a eficiência de Pareto de equilíbrios competitivos (Board & Meyer-ter-Vehn).
 - [ ] **Os melhores resultados dizem o que DEVE acontecer**, nao o que pode acontecer (Board & Meyer-ter-Vehn)
 
 ### D6. Provas (Thomson, Secao 5)
@@ -100,7 +98,7 @@ Avaliar tambem:
 
 ### D7. Figuras e diagramas (Thomson, Secao 5)
 
-- [ ] **Figuras presentes** — Ha diagramas/figuras para ilustrar o modelo e resultados? (Thomson: "Use pictures. Even simple pictures can be of tremendous help")
+- [ ] **Figuras presentes** — Um diagrama simples ajuda o leitor a entender a estrutura do modelo ou um resultado? (Thomson)
 - [ ] **Labels completos** — Alocacoes, payoffs, acoes, curvas de indiferenca estao rotulados?
 - [ ] **Sem setas desnecessarias** — Labels proximos aos objetos que designam?
 - [ ] **Relacoes logicas** — Para assumptions com relacoes logicas complexas, ha diagrama de Venn? (Thomson recomenda fortemente)
@@ -108,7 +106,7 @@ Avaliar tambem:
 
 ### D8. Assumptions e estrutura logica (Thomson, Secao 5; Board & Meyer-ter-Vehn)
 
-- [ ] **Ordem de plausibilidade decrescente** — Assumptions listadas da mais fraca/obvia para a mais forte/controversa? (Thomson: "State your assumptions in order of decreasing plausibility or generality")
+- [ ] **Ordem de plausibilidade decrescente** — As hipóteses mais gerais e plausíveis precedem as que restringem mais o modelo? (Thomson)
 - [ ] **Agrupamento** — Assumptions organizadas em grupos logicos? (A1-A3 sobre jogadores, B1-B4 sobre ambiente institucional)
 - [ ] **Relacoes logicas** — As relacoes de implicacao entre assumptions estao claras? (Strict monotonicity → monotonicity → weak monotonicity)
 - [ ] **Existencia de objetos** — Apos listar assumptions, ha ao menos um exemplo que satisfaz todas? Se o conjunto e vazio, tudo e verdade trivialmente.
@@ -116,9 +114,9 @@ Avaliar tambem:
 
 ### D9. Exemplos e aplicacoes
 
-- [ ] **Exemplos numericos bem escolhidos** — Se ha exemplos numericos, os numeros facilitam operacoes (Thomson: "choose them so that whatever operations you perform on them do not turn them into monsters")?
+- [ ] **Exemplos numéricos bem escolhidos** — Os números escolhidos mantêm os cálculos legíveis durante toda a demonstração? (Thomson)
 - [ ] **Exemplos geometricos > numericos** — Para ilustrar fenomenos gerais, exemplos geometricos (Edgeworth box, arvores de jogo) sao preferiveis a exemplos numericos com formas funcionais especificas (Thomson)?
-- [ ] **Naming de agentes** — Se agentes tem nomes, sao memoraveis e ordenados? (Thomson: "Alice, Bob, Carol, and Dwayne")
+- [ ] **Nomeação de agentes** — Nomes consistentes e fáceis de lembrar ajudam a acompanhar o exemplo? (Thomson)
 
 ---
 
@@ -193,7 +191,7 @@ Avaliar tambem:
 | Implicacoes declaradas | Sim/Nao | [comentario] |
 
 **O resultado diz o que DEVE acontecer ou o que PODE acontecer?**
-[Board & Meyer-ter-Vehn: "The best results don't tell you what might happen; they tell you what must happen."]
+[Identificar, sob as hipóteses do resultado, o que é necessário e o que é apenas possível. Critério de Board & Meyer-ter-Vehn.]
 
 **E um takeaway message compreensivel?**
 [Reescrever o resultado como frase em linguagem natural. Se nao for possivel, o enunciado precisa de trabalho.]

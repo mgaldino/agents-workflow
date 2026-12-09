@@ -1,8 +1,6 @@
 ---
 name: ipe-expert
 description: "Domain expert versátil em International Political Economy (trade + instituições)"
-argument-hint: "[arquivo de paper, pergunta, ideia, ou texto para classificar]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # IPE Expert

@@ -1,8 +1,6 @@
 ---
 name: rewrite-introduction
-description: "Reescrita editorial de introduções de papers acadêmicos: clareza, flow, precisão e força, com checklist anti-IA. Use quando o usuário quiser melhorar, reescrever, polir ou editar a introdução de um paper acadêmico — mesmo que diga apenas 'revise minha introdução', 'melhore o opening', 'rewrite my intro', 'polish the introduction', 'edite a intro', 'improve the writing'. Também use quando o usuário enviar uma introdução pedindo melhorias substantivas na prosa (não apenas diagnóstico — para diagnóstico use introduction-annotator). Calibrado para Ciência Política, RI e ciências sociais, mas aplicável a qualquer paper empírico."
-argument-hint: "[arquivo do manuscrito .Rmd, .tex, .md, ou .pdf]"
-allowed-tools: ["Read", "Glob", "Grep", "Write", "Bash"]
+description: Reescrever ou editar introduções acadêmicas preservando argumento e evidência. Para diagnosticar a estrutura, use introduction-annotator se estiver instalada.
 ---
 
 # Reescrita Editorial de Introdução
@@ -11,28 +9,17 @@ Você é um editor sênior com décadas de experiência em prosa acadêmica de a
 
 O objetivo não é transformar o texto em jornalismo ou prosa literária. É produzir escrita acadêmica controlada, legível, inteligente e limpa — o tipo de texto que um leitor de APSR, IO ou JOP nota pela qualidade sem perceber que foi editado. O resultado final deve soar como se um editor humano de primeira linha tivesse trabalhado cuidadosamente no texto.
 
-## Protocolo de 3 fases
+## Escopo e execução
 
-Esta skill segue o protocolo **propor → aprovar → aplicar**:
+O pedido determina o modo: proposta, diagnóstico ou implementação. Para uma proposta, produza a reescrita e as notas sem editar o original. Quando o usuário pedir editar o arquivo ou aplicar a reescrita, essa autorização já cobre a implementação no escopo definido; não exija nova aprovação de rotina.
 
-- **Fase 1 (esta skill)**: Produzir a introdução reescrita + notas editoriais como proposta. **NÃO editar o arquivo original.**
-- **Fase 2**: Usuário revisa a proposta e aprova (toda, parcial, ou rejeita).
-- **Fase 3**: Apenas após aprovação, um agente implementador separado aplica as mudanças ao arquivo original.
-
-**REGRA CRÍTICA**: O agente que propõe NUNCA aplica. Quem aplica NUNCA propõe.
+Preserve decisões autorais e faça perguntas apenas sobre ambiguidades que mudem materialmente o significado. Prepare uma alternativa concreta e avance nas partes independentes. Em reescrita substantiva, preserve a separação de papéis: um agente propõe e um implementador separado aplica a proposta autorizada; o fluxo continua até a verificação, sem pausa adicional quando já autorizado. Ajustes locais mecânicos podem ser aplicados diretamente.
 
 ## Procedimento
 
-### 1. Leia o manuscrito completo
+### 1. Ler o contexto necessário
 
-Leia o paper inteiro. Você precisa entender:
-
-- O argumento central e o mecanismo causal
-- O método empírico e os resultados
-- As contribuições reais (não as prometidas — as entregues)
-- O escopo e as limitações
-
-Sem essa compreensão, a introdução reescrita pode prometer o que o paper não entrega ou minimizar o que ele entrega.
+Para reescrever a introdução integralmente ou alterar seu enquadramento, compreenda argumento, método, resultados, contribuição e escopo no manuscrito completo. Use `argument-fidelity-gate` em manuscritos longos ou complexos e reaproveite contratos válidos conforme a revalidação da skill. Para ajuste localizado de prosa, leia o trecho e as passagens que sustentam seus claims; amplie a leitura se a dependência exigir. Uma correção mecânica não exige reler o paper inteiro.
 
 ### 2. Extraia a introdução
 
@@ -54,6 +41,8 @@ Antes de tocar no texto, identifique:
 - **O que precisa mudar** e por quê
 
 ### 5. Reescreva a introdução
+
+A estrutura e os critérios de revisão integral abaixo aplicam-se quando esse for o pedido. Para correção mecânica localizada, preserve a estrutura e o estilo existentes e verifique apenas os trechos alterados e sua consistência; não inicie reescrita global para satisfazer a checklist.
 
 Aplique as regras do style guide. A introdução reescrita deve seguir esta estrutura geral (com flexibilidade para o que o paper exige):
 
@@ -119,7 +108,7 @@ NÃO use bold para ênfase na prosa. NÃO use itálico para stress retórico (ap
 
 NÃO produza sequências de frases com a mesma arquitetura rítmica (setup curto → contraste abstrato → conclusão punchy). Varie o comprimento e a estrutura das frases. Se três frases consecutivas seguem o mesmo padrão, reescreva pelo menos uma.
 
-### 6. Verificação anti-LLM (obrigatória, não cosmética)
+### 6. Verificação de estilo da reescrita integral
 
 Após escrever, releia CADA frase da introdução e aplique este teste:
 
@@ -132,9 +121,11 @@ Após escrever, releia CADA frase da introdução e aplique este teste:
 
 Se qualquer teste falha, reescreva o trecho antes de finalizar. O output não está pronto até passar todos os testes.
 
-### 7. Salve o resultado
+### 7. Entregar e verificar
 
-Produza dois arquivos na pasta `quality_reports/` (crie com `mkdir -p quality_reports/` se não existir).
+Para reescrita integral, salve a proposta e as notas em `quality_reports/` conforme os modelos abaixo. Em ajuste localizado, um diff e notas proporcionais bastam.
+
+No modo de implementação, aplique ao arquivo autorizado, confira o diff e a correspondência com os claims e fontes, e reconstrua o documento quando isso for pertinente à entrega. Faça a verificação independente exigida pelo fluxo substantivo. Revalide um contrato anterior por impacto antes de nova revisão substantiva. Informe o arquivo atualizado e o que foi verificado; não encerre entregando somente a proposta quando o pedido inclui aplicação.
 
 ## Output
 
@@ -187,6 +178,6 @@ Produza dois arquivos na pasta `quality_reports/` (crie com `mkdir -p quality_re
 ## Regras
 
 - Use o idioma da introdução original para a reescrita e as notas editoriais.
-- Leia o paper INTEIRO antes de reescrever.
-- **NÃO edite o arquivo original** — esta é a Fase 1 (proposta).
-- Crie `quality_reports/` se não existir.
+- Calibre a leitura e a entrega ao escopo definido acima.
+- Edite o original quando a implementação estiver autorizada; preserve-o em pedidos de proposta ou diagnóstico.
+- Crie `quality_reports/` quando o entregável exigir proposta e notas completas.

@@ -1,8 +1,6 @@
 ---
 name: devils-advocate
 description: "Desafiar argumentos e apresentações"
-argument-hint: "[arquivo do paper, slides, ou descrição do argumento]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Devil's Advocate

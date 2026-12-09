@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compile Rmd"
+  short_description: "Run the Compile Rmd workflow"
+  default_prompt: "Use $compile-rmd to help me with this request."

@@ -1,8 +1,6 @@
 ---
 name: review-python
 description: "Revisão de qualidade de código Python"
-argument-hint: "[arquivo .py ou .ipynb]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Revisão de Código Python

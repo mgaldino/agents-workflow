@@ -1,0 +1,4 @@
+interface:
+  display_name: "ggplot2 Dataviz"
+  short_description: "Academic ggplot2 charts and audits"
+  default_prompt: "Use $ggplot-dataviz to create or audit a publication-ready ggplot2 figure."

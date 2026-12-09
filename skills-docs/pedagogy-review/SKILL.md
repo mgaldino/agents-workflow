@@ -1,8 +1,6 @@
 ---
 name: pedagogy-review
 description: "Revisão de narrativa, notação e pacing de slides"
-argument-hint: "[arquivo de slides .Rmd, .qmd, ou .pptx]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Pedagogy Review: Narrativa, Notação e Pacing

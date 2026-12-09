@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero Journal Reading"
+  short_description: "Fresh one-article agents into Zotero"
+  default_prompt: "Use $zotero-journal-reading to orchestrate one fresh reader agent per article and produce validated sources, analytical notes, and audited Zotero items."

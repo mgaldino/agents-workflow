@@ -1,8 +1,6 @@
 ---
 name: lit-review
 description: "Revisão de literatura sistemática + síntese + gaps"
-argument-hint: "[tema ou pergunta de pesquisa]"
-allowed-tools: ["Read", "Glob", "Grep", "WebSearch", "WebFetch"]
 ---
 
 # Revisão de Literatura Sistemática

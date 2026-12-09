@@ -1,0 +1,7 @@
+interface:
+  display_name: "Formal IR Outline"
+  short_description: "Plan formal IR papers and appendices"
+  default_prompt: "Use $formal-ir-outline to design the outline, formal-result placement, and appendix plan for my IR game-theory paper."
+
+policy:
+  allow_implicit_invocation: true

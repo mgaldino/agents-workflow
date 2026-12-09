@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate Bib"
+  short_description: "Run the Validate Bib workflow"
+  default_prompt: "Use $validate-bib to help me with this request."

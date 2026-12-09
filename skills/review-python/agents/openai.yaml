@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Python"
+  short_description: "Run the Review Python workflow"
+  default_prompt: "Use $review-python to help me with this request."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lit Review"
+  short_description: "Run the Lit Review workflow"
+  default_prompt: "Use $lit-review to help me with this request."

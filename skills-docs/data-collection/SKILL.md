@@ -1,8 +1,6 @@
 ---
 name: data-collection
-description: "Coleta estruturada de dados online: descoberta de fontes, download via API/bulk/scraping, gestão de credenciais, documentação rastreável e reproduzível. Use quando o usuário precisar baixar dados, montar pipeline de coleta, achar bases de dados sobre um tema, configurar acesso a APIs governamentais ou acadêmicas, ou organizar dados brutos de forma auditável — mesmo que não diga explicitamente 'coleta de dados'."
-argument-hint: "[tema, fonte ou URL dos dados]"
-allowed-tools: ["Read", "Write", "Edit", "Bash", "Glob", "Grep", "Agent", "WebSearch", "WebFetch", "AskUserQuestion"]
+description: Coletar dados online por API, download ou scraping e documentar sua proveniência. Usar para pedidos de coleta ou descoberta de bases.
 ---
 
 # Coleta Estruturada de Dados
@@ -93,7 +91,7 @@ Quando uma fonte exigir autenticação:
    # Harvard Dataverse (obter em: https://dataverse.harvard.edu/dataverseuser.xhtml?selectTab=apiTokenTab)
    DATAVERSE_API_TOKEN=seu_token_aqui
    ```
-3. **Peça ao usuário** para fornecer os valores. Armazene em `.env` (nunca no código).
+3. Oriente o usuário a configurar os valores no ambiente local ou em um `.env` ignorado pelo Git. Os valores devem ficar fora da conversa, do código e dos logs.
 4. **Verifique que `.gitignore`** contém `.env`
 5. Nos scripts, carregue com `python-dotenv`:
    ```python

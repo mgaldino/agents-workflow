@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Audit"
+  short_description: "Run the Visual Audit workflow"
+  default_prompt: "Use $visual-audit to help me with this request."

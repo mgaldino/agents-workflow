@@ -1,8 +1,6 @@
 ---
 name: validate-bib
 description: "Validar referências cruzadas de citações"
-argument-hint: "[arquivo .Rmd/.tex e arquivo .bib]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Validar Bibliografia

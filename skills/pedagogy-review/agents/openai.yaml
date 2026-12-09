@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pedagogy Review"
+  short_description: "Run the Pedagogy Review workflow"
+  default_prompt: "Use $pedagogy-review to help me with this request."

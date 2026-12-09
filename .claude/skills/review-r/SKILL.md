@@ -1,8 +1,6 @@
 ---
 name: review-r
 description: "Revisão de qualidade de código R"
-argument-hint: "[arquivo .R ou .Rmd]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Revisão de Código R

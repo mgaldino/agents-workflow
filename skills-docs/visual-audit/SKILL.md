@@ -1,8 +1,6 @@
 ---
 name: visual-audit
 description: "Auditoria visual de slides e apresentações"
-argument-hint: "[arquivo de slides .Rmd, .qmd, .pptx, ou diretório com imagens]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Auditoria Visual de Slides

@@ -1,8 +1,6 @@
 ---
 name: proofread
 description: "Revisão de gramática, typos e consistência (sem editar arquivos)"
-argument-hint: "[arquivo de texto, .Rmd, .tex, ou .md]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Revisão de Texto (Proofread)
@@ -24,7 +22,7 @@ Esta skill segue o protocolo **propor → aprovar → aplicar**:
 - **NÃO edite nenhum arquivo.** Apenas produza o relatório de revisão.
 - Identifique o idioma do texto automaticamente e revise nesse idioma.
 - Mantenha o estilo acadêmico do autor — não reescreva, apenas sinalize problemas.
-- Calcule um score numérico usando a rubrica de `.claude/rules/quality-gates.md`.
+- Se o projeto fornecer uma rubrica de revisão linguística, calcule a pontuação com essa rubrica e identifique-a no relatório.
 
 ## Dimensões de revisão
 
@@ -83,7 +81,7 @@ Esta skill segue o protocolo **propor → aprovar → aplicar**:
 [Sugestões opcionais para melhorar clareza]
 
 ## Score
-[Calcular usando rubrica quality-gates.md]
+[Indicar pontuação e rubrica, quando houver]
 Score: 100
 - [issue]: -N
 Score final: XX/100

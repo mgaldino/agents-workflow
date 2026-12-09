@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solve Dynamic Games"
+  short_description: "Solve dynamic games with dependency-safe backward induction"
+  default_prompt: "Use $solve-dynamic-games to specify and solve this dynamic game in dependency-safe order."

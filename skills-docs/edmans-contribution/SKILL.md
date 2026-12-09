@@ -1,8 +1,6 @@
 ---
 name: edmans-contribution
 description: "Avaliar Contribution de paper segundo framework Edmans (1000 Rejections)"
-argument-hint: "[arquivo do manuscrito .pdf, .tex, .md, ou .Rmd]"
-allowed-tools: ["Read", "Glob", "Grep"]
 ---
 
 # Avaliacao de Contribution (Edmans, 2025)

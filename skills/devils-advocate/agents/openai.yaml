@@ -1,0 +1,4 @@
+interface:
+  display_name: "Devils Advocate"
+  short_description: "Run the Devils Advocate workflow"
+  default_prompt: "Use $devils-advocate to help me with this request."

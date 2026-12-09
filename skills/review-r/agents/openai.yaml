@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review R"
+  short_description: "Run the Review R workflow"
+  default_prompt: "Use $review-r to help me with this request."

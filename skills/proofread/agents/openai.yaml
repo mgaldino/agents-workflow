@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proofread"
+  short_description: "Run the Proofread workflow"
+  default_prompt: "Use $proofread to help me with this request."

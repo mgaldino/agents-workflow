@@ -1,8 +1,6 @@
 ---
 name: compile-rmd
 description: "Compilar RMarkdown (PDF/HTML via rmarkdown::render)"
-argument-hint: "[arquivo .Rmd e formato: pdf|html]"
-allowed-tools: ["Read", "Bash", "Glob", "Grep"]
 ---
 
 # Compilar RMarkdown
